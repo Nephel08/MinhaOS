@@ -1,0 +1,6 @@
+{
+  "name": "LifeOS",
+  "description": "Aplicação completa de organização pessoal, rotina, saúde, alimentação, diário, estudos, foco, metas e finanças com armazenamento local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
